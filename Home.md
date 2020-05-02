@@ -1,4 +1,4 @@
-# Gra z Labiryntem
+# Aplikacja dla stomatologa
 Realizatorzy: Krzysztof Gryko, Kamil Gajewski
 
 Język: C#
